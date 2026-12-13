@@ -3,7 +3,7 @@
 
 package:
   name: r-laf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0627227c07fa0c227f34a6e1f0a1f20ea96b9afa0e3cc09a383fb6c164d8689c
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
